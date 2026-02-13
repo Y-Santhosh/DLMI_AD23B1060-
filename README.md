@@ -274,7 +274,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 👥 Authors
 
-- Your Name - [GitHub Profile](https://github.com/yourusername)
+- Santhosh - [GitHub Profile](https://github.com/Y-Santhosh)
 
 ## 🙏 Acknowledgments
 
@@ -286,7 +286,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For questions or feedback, please:
 - Open an issue on GitHub
-- Contact: your.email@example.com
+- Contact: ad23b1060@iiitr.ac.in
 
 ---
 
